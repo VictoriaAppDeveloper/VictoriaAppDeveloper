@@ -65,9 +65,3 @@ I'm continuously improving my skills in:
 
 ## My projects
 [Bounty Hunter](https://github.com/VictoriaAppDeveloper/bountyhunter)
-
-
-## Contact
-
-* **Telegram:** [@trycatchfinallythrow](https://t.me/trycatchfinallythrow)
-* **Email:** [gh3dhl783@gmail.com](gh3dhl783@gmail.com)
