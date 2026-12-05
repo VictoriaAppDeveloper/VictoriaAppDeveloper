@@ -71,4 +71,4 @@ the code, and the result ships to production with tests, monitoring and security
 ### 📫 Contact
 
 <!-- Put one link here: your Contra profile or a contact e-mail you are fine to make public. -->
-Open to freelance projects and part-time B2B contracts. The best way to reach me: **[Contra profile](https://contra.com/eidoxadev)**
+Open to freelance projects and part-time B2B contracts. The best way to reach me: **[Contra profile](https://contra.com/eidoxadev)**, **[Gmail](mailto:eidoxadev@gmail.com)**
